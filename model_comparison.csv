@@ -1,0 +1,9 @@
+version,model,best_params,accuracy,precision,recall,f1,roc_auc
+base,Gradient Boosting,"{'feature_selection__k': 'all', 'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100}",0.7753424657534247,0.7737556561085973,0.8423645320197044,0.8066037735849056,0.8463936021407286
+base,Random Forest,"{'feature_selection__k': 'all', 'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2, 'model__n_estimators': 100}",0.7479452054794521,0.7341772151898734,0.8571428571428571,0.7909090909090909,0.8409353524296053
+with_lag,Gradient Boosting,"{'feature_selection__k': 'all', 'model__learning_rate': 0.1, 'model__max_depth': 5, 'model__n_estimators': 100}",0.7589041095890411,0.7725118483412322,0.8029556650246306,0.7874396135265701,0.8198321474183543
+with_lag,Logistic Regression,"{'feature_selection__k': 'all', 'model__C': 10}",0.7506849315068493,0.7745098039215687,0.7783251231527094,0.7764127764127764,0.8199841878002798
+with_lag,Random Forest,"{'feature_selection__k': 'all', 'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 5, 'model__n_estimators': 200}",0.7315068493150685,0.7312775330396476,0.8177339901477833,0.772093023255814,0.8206835735571367
+base,Logistic Regression,"{'feature_selection__k': 'all', 'model__C': 10}",0.726027397260274,0.764102564102564,0.7339901477832512,0.7487437185929648,0.811044213343064
+base,Decision Tree,"{'feature_selection__k': 'all', 'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__min_samples_split': 2}",0.6986301369863014,0.746031746031746,0.6945812807881774,0.7193877551020408,0.7589855865717934
+with_lag,Decision Tree,"{'feature_selection__k': 7, 'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__min_samples_split': 10}",0.6904109589041096,0.7368421052631579,0.6896551724137931,0.712468193384224,0.732332907620264
